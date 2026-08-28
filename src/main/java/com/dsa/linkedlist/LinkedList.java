@@ -1,4 +1,4 @@
-package com.jobhunting.dsa.linkedlist;
+package com.dsa.linkedlist;
 
 public class LinkedList {
 

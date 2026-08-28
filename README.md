@@ -1,8 +1,7 @@
-# Job Hunting — Java Data Structures & Algorithms
+# Java Data Structures & Algorithms
 
-A portfolio project for interview prep: Java implementations of core data
-structures and algorithms, each backed by unit tests. Built while learning
-DSA, with the goal of having a clean, tested GitHub repo to show employers.
+Java implementations of core data structures and algorithms, each backed
+by unit tests. A personal project for learning DSA.
 
 ## Project structure
 
@@ -11,15 +10,15 @@ DSA, with the goal of having a clean, tested GitHub repo to show employers.
 ├── pom.xml
 ├── README.md
 └── src
-    ├── main/java/com/jobhunting/dsa/
+    ├── main/java/com/dsa/
     │   └── linkedlist/
     │       └── LinkedList.java
-    └── test/java/com/jobhunting/dsa/
+    └── test/java/com/dsa/
         └── linkedlist/
             └── LinkedListTest.java
 ```
 
-Each data structure gets its own package under `com.jobhunting.dsa`
+Each data structure gets its own package under `com.dsa`
 (e.g. `linkedlist`, `stack`, `queue`, `tree`, `graph`), with a matching
 test package under `src/test/java`.
 
@@ -38,7 +37,7 @@ Runs the full JUnit 5 suite and prints a pass/fail summary.
 
 ## Progress
 
-### Linked List (`com.jobhunting.dsa.linkedlist`)
+### Linked List (`com.dsa.linkedlist`)
 
 - [x] Constructor, `getHead`/`getTail`/`getLength`
 - [x] `printList` / `printAll`
@@ -69,4 +68,4 @@ Each class has a corresponding JUnit 5 test class covering:
 
 ## License
 
-Personal learning/portfolio project.
+Personal learning project.

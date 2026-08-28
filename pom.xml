@@ -4,13 +4,13 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.jobhunting</groupId>
-    <artifactId>dsa-job-hunting</artifactId>
+    <groupId>com.dsa</groupId>
+    <artifactId>dsa</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
-    <name>Job Hunting - Java Data Structures and Algorithms</name>
-    <description>Interview-prep portfolio project implementing core data structures and algorithms in Java, with unit tests for each.</description>
+    <name>Java Data Structures and Algorithms</name>
+    <description>Core data structures and algorithms implemented in Java, with unit tests for each.</description>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
