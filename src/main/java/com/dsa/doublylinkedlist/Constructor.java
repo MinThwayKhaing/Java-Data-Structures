@@ -1,6 +1,6 @@
-package com.dsa.linkedlist;
+package com.dsa.doublylinkedlist;
 
-public class LinkedList {
+public class Constructor {
 
     private Node head;
     private Node tail;
@@ -9,13 +9,14 @@ public class LinkedList {
     class Node {
         int value;
         Node next;
+        Node prev;
 
         Node(int value) {
             this.value = value;
         }
     }
 
-    public LinkedList(int value) {
+    public Constructor(int value) {
         Node newNode = new Node(value);
         head = newNode;
         tail = newNode;
@@ -51,30 +52,12 @@ public class LinkedList {
             System.out.println("Tail: " + tail.value);
         }
         System.out.println("Length:" + length);
-        System.out.println("\nLinked List:");
+        System.out.println("\nDoubly Linked List:");
         if (length == 0) {
             System.out.println("empty");
         } else {
             printList();
         }
-    }
-
-    public void makeEmpty() {
-        head = null;
-        tail = null;
-        length = 0;
-    }
-
-    public void append(int value) {
-        Node newNode = new Node(value);
-        if (length == 0) {
-            head = newNode;
-            tail = newNode;
-        } else {
-            tail.next = newNode;
-            tail = newNode;
-        }
-        length++;
     }
 
 }

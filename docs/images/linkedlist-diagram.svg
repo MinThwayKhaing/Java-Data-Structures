@@ -1,0 +1,48 @@
+<svg viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrowRightOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#f2b483"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="520" fill="#1c1c1c"/>
+
+  <!-- head label -->
+  <rect x="140" y="70" width="140" height="60" rx="4" fill="#d6a6e2"/>
+  <text x="210" y="108" text-anchor="middle" font-size="26" fill="#1c1c1c">head</text>
+  <line x1="210" y1="130" x2="210" y2="185" stroke="#f2b483" stroke-width="8" marker-end="url(#arrowRightOrange)"/>
+
+  <!-- tail label -->
+  <rect x="870" y="70" width="140" height="60" rx="4" fill="#d6a6e2"/>
+  <text x="940" y="108" text-anchor="middle" font-size="26" fill="#1c1c1c">tail</text>
+  <line x1="940" y1="130" x2="940" y2="185" stroke="#f2b483" stroke-width="8" marker-end="url(#arrowRightOrange)"/>
+
+  <!-- nodes -->
+  <g>
+    <circle cx="210" cy="330" r="80" fill="#d6a6e2"/>
+    <text x="210" y="342" text-anchor="middle" font-size="40" fill="#1c1c1c">11</text>
+  </g>
+  <g>
+    <circle cx="450" cy="330" r="80" fill="#d6a6e2"/>
+    <text x="450" y="342" text-anchor="middle" font-size="40" fill="#1c1c1c">3</text>
+  </g>
+  <g>
+    <circle cx="690" cy="330" r="80" fill="#d6a6e2"/>
+    <text x="690" y="342" text-anchor="middle" font-size="40" fill="#1c1c1c">23</text>
+  </g>
+  <g>
+    <circle cx="940" cy="330" r="80" fill="#d6a6e2"/>
+    <text x="940" y="342" text-anchor="middle" font-size="40" fill="#1c1c1c">7</text>
+  </g>
+
+  <!-- next arrows -->
+  <line x1="290" y1="330" x2="365" y2="330" stroke="#f2b483" stroke-width="10" marker-end="url(#arrowRightOrange)"/>
+  <line x1="530" y1="330" x2="605" y2="330" stroke="#f2b483" stroke-width="10" marker-end="url(#arrowRightOrange)"/>
+  <line x1="770" y1="330" x2="855" y2="330" stroke="#f2b483" stroke-width="10" marker-end="url(#arrowRightOrange)"/>
+
+  <!-- null after tail -->
+  <line x1="1020" y1="330" x2="1090" y2="330" stroke="#1c1c1c" stroke-width="4" marker-end="url(#arrowRightOrange)"/>
+  <text x="1075" y="315" text-anchor="middle" font-size="20" fill="#e8e8e8">null</text>
+
+  <text x="600" y="470" text-anchor="middle" font-size="22" fill="#9a9a9a">Singly linked list — each node only points forward via next</text>
+</svg>

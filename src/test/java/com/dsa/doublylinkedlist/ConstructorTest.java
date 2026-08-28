@@ -9,7 +9,7 @@ import java.io.PrintStream;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class DoublyLinkedListTest {
+class ConstructorTest {
 
     private final PrintStream originalOut = System.out;
     private ByteArrayOutputStream capturedOut;
@@ -27,7 +27,7 @@ class DoublyLinkedListTest {
 
     @Test
     void constructorInitializesHeadTailAndLength() {
-        DoublyLinkedList list = new DoublyLinkedList(4);
+        Constructor list = new Constructor(4);
 
         assertEquals(4, list.getHead().value);
         assertEquals(4, list.getTail().value);
@@ -37,7 +37,7 @@ class DoublyLinkedListTest {
 
     @Test
     void constructorLeavesNextAndPrevNull() {
-        DoublyLinkedList list = new DoublyLinkedList(7);
+        Constructor list = new Constructor(7);
 
         assertNull(list.getHead().next);
         assertNull(list.getHead().prev);
@@ -45,7 +45,7 @@ class DoublyLinkedListTest {
 
     @Test
     void printListWritesSingleValueOnItsOwnLine() {
-        DoublyLinkedList list = new DoublyLinkedList(9);
+        Constructor list = new Constructor(9);
 
         list.printList();
 
@@ -54,7 +54,7 @@ class DoublyLinkedListTest {
 
     @Test
     void printAllReportsHeadTailAndLengthWhenListIsNotEmpty() {
-        DoublyLinkedList list = new DoublyLinkedList(5);
+        Constructor list = new Constructor(5);
 
         list.printAll();
 

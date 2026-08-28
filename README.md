@@ -9,22 +9,27 @@ by unit tests. A personal project for learning DSA.
 .
 ├── pom.xml
 ├── README.md
+├── docs/
+│   ├── constructor-en.md
+│   └── constructor-ja.md
 └── src
     ├── main/java/com/dsa/
     │   ├── linkedlist/
-    │   │   └── LinkedList.java
+    │   │   └── Constructor.java
     │   └── doublylinkedlist/
-    │       └── DoublyLinkedList.java
+    │       └── Constructor.java
     └── test/java/com/dsa/
         ├── linkedlist/
-        │   └── LinkedListTest.java
+        │   └── ConstructorTest.java
         └── doublylinkedlist/
-            └── DoublyLinkedListTest.java
+            └── ConstructorTest.java
 ```
 
 Each data structure gets its own package under `com.dsa`
-(e.g. `linkedlist`, `doublylinkedlist`, `stack`, `queue`, `tree`, `graph`),
-with a matching test package under `src/test/java`.
+(e.g. `linkedlist`, `doublylinkedlist`, `stack`, `queue`, `tree`, `graph`).
+Inside each package, every operation gets its own file — `Constructor.java`
+first, then `Append.java`, `RemoveLast.java`, and so on as they're learned —
+each with a matching test class under `src/test/java`.
 
 ## Requirements
 
@@ -39,28 +44,30 @@ mvn test
 
 Runs the full JUnit 5 suite and prints a pass/fail summary.
 
+## Documentation
+
+Plain-English and JLPT N3-level Japanese walkthroughs of how the
+constructor builds the first node:
+
+- [docs/constructor-en.md](docs/constructor-en.md)
+- [docs/constructor-ja.md](docs/constructor-ja.md)
+
 ## Progress
 
 ### Linked List (`com.dsa.linkedlist`)
 
-- [x] Constructor, `getHead`/`getTail`/`getLength`
-- [x] `printList` / `printAll`
-- [x] `makeEmpty`
-- [x] `append`
-- [ ] `prepend`
-- [ ] `removeLast`
-
-Upcoming methods (`prepend`, `removeLast`, etc.) will be added as their own
-commits with matching unit tests as they're learned.
+- [x] `Constructor` — `getHead`/`getTail`/`getLength`, `printList`/`printAll`
+- [ ] `Append`
+- [ ] `Prepend`
+- [ ] `RemoveLast`
 
 ### Doubly Linked List (`com.dsa.doublylinkedlist`)
 
-- [x] Constructor, `getHead`/`getTail`/`getLength`
-- [x] `printList` / `printAll`
-- [ ] `append`
-- [ ] `prepend`
-- [ ] `removeLast`
-- [ ] `removeFirst`
+- [x] `Constructor` — `getHead`/`getTail`/`getLength`, `printList`/`printAll`
+- [ ] `Append`
+- [ ] `Prepend`
+- [ ] `RemoveLast`
+- [ ] `RemoveFirst`
 
 ### Roadmap
 

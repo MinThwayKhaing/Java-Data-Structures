@@ -1,0 +1,55 @@
+<svg viewBox="0 0 1200 560" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#f2b483"/>
+    </marker>
+    <marker id="arrowOlive" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#cfd18f"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="560" fill="#1c1c1c"/>
+
+  <!-- head label -->
+  <rect x="140" y="70" width="140" height="60" rx="4" fill="#d6a6e2"/>
+  <text x="210" y="108" text-anchor="middle" font-size="26" fill="#1c1c1c">head</text>
+  <line x1="210" y1="130" x2="210" y2="205" stroke="#f2b483" stroke-width="8" marker-end="url(#arrowOrange)"/>
+
+  <!-- tail label -->
+  <rect x="870" y="70" width="140" height="60" rx="4" fill="#d6a6e2"/>
+  <text x="940" y="108" text-anchor="middle" font-size="26" fill="#1c1c1c">tail</text>
+  <line x1="940" y1="130" x2="940" y2="205" stroke="#f2b483" stroke-width="8" marker-end="url(#arrowOrange)"/>
+
+  <!-- nodes -->
+  <circle cx="210" cy="350" r="80" fill="#d6a6e2"/>
+  <text x="210" y="362" text-anchor="middle" font-size="40" fill="#1c1c1c">11</text>
+
+  <circle cx="450" cy="350" r="80" fill="#d6a6e2"/>
+  <text x="450" y="362" text-anchor="middle" font-size="40" fill="#1c1c1c">3</text>
+
+  <circle cx="690" cy="350" r="80" fill="#d6a6e2"/>
+  <text x="690" y="362" text-anchor="middle" font-size="40" fill="#1c1c1c">23</text>
+
+  <circle cx="940" cy="350" r="80" fill="#d6a6e2"/>
+  <text x="940" y="362" text-anchor="middle" font-size="40" fill="#1c1c1c">7</text>
+
+  <!-- next arrows (top row, pointing right) -->
+  <line x1="290" y1="310" x2="365" y2="310" stroke="#f2b483" stroke-width="8" marker-end="url(#arrowOrange)"/>
+  <line x1="530" y1="310" x2="605" y2="310" stroke="#f2b483" stroke-width="8" marker-end="url(#arrowOrange)"/>
+  <line x1="770" y1="310" x2="855" y2="310" stroke="#f2b483" stroke-width="8" marker-end="url(#arrowOrange)"/>
+
+  <!-- next -> null after tail -->
+  <line x1="1020" y1="310" x2="1090" y2="310" stroke="#1c1c1c" stroke-width="4" marker-end="url(#arrowOrange)"/>
+  <text x="1075" y="295" text-anchor="middle" font-size="20" fill="#e8e8e8">null</text>
+
+  <!-- prev arrows (bottom row, pointing left) -->
+  <line x1="605" y1="395" x2="530" y2="395" stroke="#cfd18f" stroke-width="8" marker-end="url(#arrowOlive)"/>
+  <line x1="365" y1="395" x2="290" y2="395" stroke="#cfd18f" stroke-width="8" marker-end="url(#arrowOlive)"/>
+  <line x1="855" y1="395" x2="770" y2="395" stroke="#cfd18f" stroke-width="8" marker-end="url(#arrowOlive)"/>
+
+  <!-- prev -> null before head -->
+  <line x1="130" y1="395" x2="60" y2="395" stroke="#1c1c1c" stroke-width="4" marker-end="url(#arrowOlive)"/>
+  <text x="75" y="415" text-anchor="middle" font-size="20" fill="#e8e8e8">null</text>
+
+  <text x="600" y="500" text-anchor="middle" font-size="22" fill="#9a9a9a">Doubly linked list — next points forward, prev points backward</text>
+</svg>
