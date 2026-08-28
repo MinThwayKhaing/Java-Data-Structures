@@ -11,16 +11,20 @@ by unit tests. A personal project for learning DSA.
 ├── README.md
 └── src
     ├── main/java/com/dsa/
-    │   └── linkedlist/
-    │       └── LinkedList.java
+    │   ├── linkedlist/
+    │   │   └── LinkedList.java
+    │   └── doublylinkedlist/
+    │       └── DoublyLinkedList.java
     └── test/java/com/dsa/
-        └── linkedlist/
-            └── LinkedListTest.java
+        ├── linkedlist/
+        │   └── LinkedListTest.java
+        └── doublylinkedlist/
+            └── DoublyLinkedListTest.java
 ```
 
 Each data structure gets its own package under `com.dsa`
-(e.g. `linkedlist`, `stack`, `queue`, `tree`, `graph`), with a matching
-test package under `src/test/java`.
+(e.g. `linkedlist`, `doublylinkedlist`, `stack`, `queue`, `tree`, `graph`),
+with a matching test package under `src/test/java`.
 
 ## Requirements
 
@@ -48,6 +52,15 @@ Runs the full JUnit 5 suite and prints a pass/fail summary.
 
 Upcoming methods (`prepend`, `removeLast`, etc.) will be added as their own
 commits with matching unit tests as they're learned.
+
+### Doubly Linked List (`com.dsa.doublylinkedlist`)
+
+- [x] Constructor, `getHead`/`getTail`/`getLength`
+- [x] `printList` / `printAll`
+- [ ] `append`
+- [ ] `prepend`
+- [ ] `removeLast`
+- [ ] `removeFirst`
 
 ### Roadmap
 
